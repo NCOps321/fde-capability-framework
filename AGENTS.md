@@ -1,0 +1,3 @@
+# Agent instructions
+
+Read README and foundations before changing content. Preserve stable cookbook IDs and six-plane terminology. Separate vendor-neutral requirements from implementation-specific tooling. Cloudflare First is the only maintained reference profile; do not imply alternatives are implemented. Select cookbook and profile, inspect existing project code, record architecture decisions, agree acceptance and controls, implement incremental changes with tests, and report actual evidence. Never deploy, spend money, access production data or change permissions without authorisation. Never invent validation. Keep secrets out of the repository. Run `python scripts/validate.py` before submitting a PR. Update catalogue, links and changelog with changes.

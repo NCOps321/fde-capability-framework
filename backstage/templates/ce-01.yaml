@@ -1,0 +1,26 @@
+apiVersion: scaffolder.backstage.io/v1beta3
+kind: Template
+metadata:
+  name: ce-01-maturity-assessment
+  title: CE-01 — Rapid FDE maturity assessment
+  description: Optional, vendor-neutral current-state assessment. No infrastructure is provisioned.
+  tags: [fde, capability-enablement, assessment, optional]
+spec:
+  owner: group:default/fde-team
+  type: assessment
+  presentation:
+    buttonLabels:
+      createButtonText: Open assessment
+  steps:
+    - id: prepare
+      name: Prepare assessment launch
+      action: debug:log
+      input:
+        message: Open the assessment link. Responses are not submitted to Backstage.
+  output:
+    links:
+      - title: Launch interactive assessment
+        url: https://assessment.example.invalid/
+    text:
+      - title: Next steps
+        content: Export Markdown or JSON locally and review capability gaps with your sponsor.

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "AI-01",
+    "title": "Assistant / copilot",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-01.md"
+  },
+  {
+    "id": "AI-02",
+    "title": "Knowledge retrieval (RAG)",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-02.md"
+  },
+  {
+    "id": "AI-03",
+    "title": "Intelligent document processing",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-03.md"
+  },
+  {
+    "id": "AI-04",
+    "title": "Structured data extraction",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-04.md"
+  },
+  {
+    "id": "AI-05",
+    "title": "Classification and routing",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-05.md"
+  },
+  {
+    "id": "AI-06",
+    "title": "Content generation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-06.md"
+  },
+  {
+    "id": "AI-07",
+    "title": "Conversational analytics",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-07.md"
+  },
+  {
+    "id": "AI-08",
+    "title": "Predictive analytics",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-08.md"
+  },
+  {
+    "id": "AI-09",
+    "title": "Intelligent process automation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-09.md"
+  },
+  {
+    "id": "AI-10",
+    "title": "Human-in-the-loop AI",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-10.md"
+  },
+  {
+    "id": "AI-11",
+    "title": "Tool-calling agent",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-11.md"
+  },
+  {
+    "id": "AI-12",
+    "title": "Autonomous agent",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-12.md"
+  },
+  {
+    "id": "AI-13",
+    "title": "Multi-agent system",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-13.md"
+  },
+  {
+    "id": "AI-14",
+    "title": "Browser automation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-14.md"
+  },
+  {
+    "id": "AI-15",
+    "title": "Multimodal AI",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-15.md"
+  },
+  {
+    "id": "AI-16",
+    "title": "Voice and conversational AI",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-16.md"
+  },
+  {
+    "id": "AI-17",
+    "title": "Continuous monitoring",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-17.md"
+  },
+  {
+    "id": "AI-18",
+    "title": "Enterprise AI workspace",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-18.md"
+  },
+  {
+    "id": "AI-19",
+    "title": "AI application factory",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-19.md"
+  },
+  {
+    "id": "AI-20",
+    "title": "Multi-tenant AI service",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/ai-20.md"
+  },
+  {
+    "id": "PL-01",
+    "title": "Model access and routing",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-01.md"
+  },
+  {
+    "id": "PL-02",
+    "title": "Prompt and context management",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-02.md"
+  },
+  {
+    "id": "PL-03",
+    "title": "AI evaluation and regression",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-03.md"
+  },
+  {
+    "id": "PL-04",
+    "title": "Enterprise integration",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-04.md"
+  },
+  {
+    "id": "PL-05",
+    "title": "Data ingestion and preparation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-05.md"
+  },
+  {
+    "id": "PL-06",
+    "title": "Identity and access",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-06.md"
+  },
+  {
+    "id": "PL-07",
+    "title": "Secure execution and isolation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-07.md"
+  },
+  {
+    "id": "PL-08",
+    "title": "AI security and guardrails",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-08.md"
+  },
+  {
+    "id": "PL-09",
+    "title": "Observability and audit",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-09.md"
+  },
+  {
+    "id": "PL-10",
+    "title": "Consumption and cost management",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-10.md"
+  },
+  {
+    "id": "PL-11",
+    "title": "Continuous deployment",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-11.md"
+  },
+  {
+    "id": "PL-12",
+    "title": "Business outcome measurement",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/pl-12.md"
+  },
+  {
+    "id": "INT-01",
+    "title": "External model integration",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-01.md"
+  },
+  {
+    "id": "INT-02",
+    "title": "Private enterprise connectivity",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-02.md"
+  },
+  {
+    "id": "INT-03",
+    "title": "Enterprise database integration",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-03.md"
+  },
+  {
+    "id": "INT-04",
+    "title": "Business system integration",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-04.md"
+  },
+  {
+    "id": "INT-05",
+    "title": "External agents and tools",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-05.md"
+  },
+  {
+    "id": "INT-06",
+    "title": "Specialist Python execution",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-06.md"
+  },
+  {
+    "id": "INT-07",
+    "title": "External cloud execution",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-07.md"
+  },
+  {
+    "id": "INT-08",
+    "title": "Identity federation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-08.md"
+  },
+  {
+    "id": "INT-09",
+    "title": "External telemetry and evaluation",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-09.md"
+  },
+  {
+    "id": "INT-10",
+    "title": "Enterprise data platform integration",
+    "status": "draft",
+    "profile": "cloudflare-first",
+    "profile_path": "docs/implementations/cloudflare-first/golden-paths/int-10.md"
+  }
+]

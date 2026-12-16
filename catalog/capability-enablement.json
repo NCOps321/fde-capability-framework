@@ -1,0 +1,12 @@
+[
+  {
+    "id": "CE-01",
+    "title": "Rapid FDE maturity assessment",
+    "optional": true,
+    "status": "draft",
+    "technology": "vendor-neutral",
+    "guide": "docs/toolkits/ce-01.md",
+    "template": "backstage/templates/ce-01.yaml",
+    "asset": "tools/maturity-assessment/index.html"
+  }
+]

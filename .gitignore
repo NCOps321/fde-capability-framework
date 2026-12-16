@@ -1,0 +1,7 @@
+site/
+.venv/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+__pycache__/

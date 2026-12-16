@@ -1,0 +1,628 @@
+[
+  {
+    "id": "AI-01",
+    "title": "Assistant / copilot",
+    "status": "draft",
+    "services": "Workers, AI Gateway, Workers AI, D1",
+    "recipes": [
+      "R03",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-02",
+    "title": "Knowledge retrieval (RAG)",
+    "status": "draft",
+    "services": "AI Search, R2, Vectorize, AI Gateway",
+    "recipes": [
+      "R10",
+      "R03",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-03",
+    "title": "Intelligent document processing",
+    "status": "draft",
+    "services": "Workers AI, AI Gateway, R2, Workflows, Queues",
+    "recipes": [
+      "R12",
+      "R03",
+      "R05",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-04",
+    "title": "Structured data extraction",
+    "status": "draft",
+    "services": "Workers, AI Gateway, D1, R2",
+    "recipes": [
+      "R12",
+      "R03",
+      "R02",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-05",
+    "title": "Classification and routing",
+    "status": "draft",
+    "services": "Workers AI, Queues, Workflows, AI Gateway",
+    "recipes": [
+      "R03",
+      "R05",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-06",
+    "title": "Content generation",
+    "status": "draft",
+    "services": "Workers, AI Gateway, R2",
+    "recipes": [
+      "R03",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-07",
+    "title": "Conversational analytics",
+    "status": "draft",
+    "services": "Workers, AI Gateway, Hyperdrive, D1, Sandboxes",
+    "recipes": [
+      "R06",
+      "R03",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-08",
+    "title": "Predictive analytics",
+    "status": "draft",
+    "services": "Containers, R2, Pipelines, Workflows; external ML as required",
+    "recipes": [
+      "R13",
+      "R04",
+      "R02",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-09",
+    "title": "Intelligent process automation",
+    "status": "draft",
+    "services": "Workflows, Queues, Workers, AI Gateway",
+    "recipes": [
+      "R05",
+      "R06",
+      "R03",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-10",
+    "title": "Human-in-the-loop AI",
+    "status": "draft",
+    "services": "Workflows, Durable Objects, D1, Access",
+    "recipes": [
+      "R05",
+      "R07",
+      "R14",
+      "R08",
+      "R09",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-11",
+    "title": "Tool-calling agent",
+    "status": "draft",
+    "services": "Agents SDK, MCP, AI Gateway, Workers, Tunnel",
+    "recipes": [
+      "R11",
+      "R06",
+      "R03",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-12",
+    "title": "Autonomous agent",
+    "status": "draft",
+    "services": "Agents SDK, Durable Objects, Sandboxes, Workflows",
+    "recipes": [
+      "R11",
+      "R05",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-13",
+    "title": "Multi-agent system",
+    "status": "draft",
+    "services": "Agents SDK, Durable Objects, Queues, Workflows",
+    "recipes": [
+      "R11",
+      "R05",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-14",
+    "title": "Browser automation",
+    "status": "draft",
+    "services": "Browser Run, Sandboxes, Agents SDK",
+    "recipes": [
+      "R11",
+      "R13",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-15",
+    "title": "Multimodal AI",
+    "status": "draft",
+    "services": "Workers AI, AI Gateway, R2, Containers",
+    "recipes": [
+      "R12",
+      "R03",
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-16",
+    "title": "Voice and conversational AI",
+    "status": "draft",
+    "services": "Workers AI, Realtime, Durable Objects, AI Gateway",
+    "recipes": [
+      "R03",
+      "R04",
+      "R13",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-17",
+    "title": "Continuous monitoring",
+    "status": "draft",
+    "services": "Cron Triggers, Agents SDK, Queues, Workflows",
+    "recipes": [
+      "R05",
+      "R11",
+      "R08",
+      "R07",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-18",
+    "title": "Enterprise AI workspace",
+    "status": "draft",
+    "services": "Agents SDK, Durable Objects, R2, Sandboxes, MCP",
+    "recipes": [
+      "R11",
+      "R02",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-19",
+    "title": "AI application factory",
+    "status": "draft",
+    "services": "Dynamic Workers, Workers for Platforms, Sandboxes, Artifacts where available",
+    "recipes": [
+      "R01",
+      "R11",
+      "R13",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "AI-20",
+    "title": "Multi-tenant AI service",
+    "status": "draft",
+    "services": "Workers for Platforms, AI Gateway, D1, R2, Analytics Engine",
+    "recipes": [
+      "R02",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-01",
+    "title": "Model access and routing",
+    "status": "draft",
+    "services": "AI Gateway, Workers AI",
+    "recipes": [
+      "R03",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-02",
+    "title": "Prompt and context management",
+    "status": "draft",
+    "services": "R2, KV, D1; versioned prompts",
+    "recipes": [
+      "R02",
+      "R03",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-03",
+    "title": "AI evaluation and regression",
+    "status": "draft",
+    "services": "Workers, D1, Workflows; custom or external evaluation",
+    "recipes": [
+      "R04",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-04",
+    "title": "Enterprise integration",
+    "status": "draft",
+    "services": "MCP, Tunnel, Workers VPC, Hyperdrive",
+    "recipes": [
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-05",
+    "title": "Data ingestion and preparation",
+    "status": "draft",
+    "services": "Pipelines, R2, Queues, Workflows",
+    "recipes": [
+      "R02",
+      "R05",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-06",
+    "title": "Identity and access",
+    "status": "draft",
+    "services": "Access, Gateway, API Shield",
+    "recipes": [
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-07",
+    "title": "Secure execution and isolation",
+    "status": "draft",
+    "services": "Sandboxes, Dynamic Workers, Secrets Store",
+    "recipes": [
+      "R07",
+      "R13",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-08",
+    "title": "AI security and guardrails",
+    "status": "draft",
+    "services": "AI Gateway, DLP, WAF, Gateway; application-level validation",
+    "recipes": [
+      "R07",
+      "R11",
+      "R04",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-09",
+    "title": "Observability and audit",
+    "status": "draft",
+    "services": "Workers Logs, tracing, Logpush, Analytics Engine",
+    "recipes": [
+      "R08",
+      "R07",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-10",
+    "title": "Consumption and cost management",
+    "status": "draft",
+    "services": "AI Gateway, Analytics Engine, D1",
+    "recipes": [
+      "R08",
+      "R07",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-11",
+    "title": "Continuous deployment",
+    "status": "draft",
+    "services": "Workers Builds, GitHub Actions, Wrangler, Cloudflare API",
+    "recipes": [
+      "R09",
+      "R01",
+      "R07",
+      "R08",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "PL-12",
+    "title": "Business outcome measurement",
+    "status": "draft",
+    "services": "Analytics Engine, D1, Pipelines; custom business metrics",
+    "recipes": [
+      "R14",
+      "R08",
+      "R07",
+      "R09",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-01",
+    "title": "External model integration",
+    "status": "draft",
+    "services": "AI Gateway",
+    "recipes": [
+      "R03",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-02",
+    "title": "Private enterprise connectivity",
+    "status": "draft",
+    "services": "Workers VPC, Tunnel",
+    "recipes": [
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-03",
+    "title": "Enterprise database integration",
+    "status": "draft",
+    "services": "Hyperdrive or database-specific connectors",
+    "recipes": [
+      "R06",
+      "R02",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-04",
+    "title": "Business system integration",
+    "status": "draft",
+    "services": "Workers, REST, webhooks, Queues",
+    "recipes": [
+      "R06",
+      "R05",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-05",
+    "title": "External agents and tools",
+    "status": "draft",
+    "services": "MCP, Agents SDK",
+    "recipes": [
+      "R11",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-06",
+    "title": "Specialist Python execution",
+    "status": "draft",
+    "services": "Containers, Sandboxes",
+    "recipes": [
+      "R13",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-07",
+    "title": "External cloud execution",
+    "status": "draft",
+    "services": "Workers, authenticated APIs",
+    "recipes": [
+      "R13",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-08",
+    "title": "Identity federation",
+    "status": "draft",
+    "services": "Access, SAML/OIDC",
+    "recipes": [
+      "R07",
+      "R06",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-09",
+    "title": "External telemetry and evaluation",
+    "status": "draft",
+    "services": "OpenTelemetry, export adapters",
+    "recipes": [
+      "R08",
+      "R04",
+      "R07",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "id": "INT-10",
+    "title": "Enterprise data platform integration",
+    "status": "draft",
+    "services": "R2, Pipelines, API connectors",
+    "recipes": [
+      "R06",
+      "R02",
+      "R07",
+      "R08",
+      "R09",
+      "R14",
+      "R15"
+    ]
+  }
+]

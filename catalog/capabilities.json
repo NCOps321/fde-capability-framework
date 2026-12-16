@@ -1,0 +1,32 @@
+[
+  {
+    "plane": "Control",
+    "responsibility": "Provision, configure and deploy",
+    "contract": "Versioned provisioning, environment isolation, repeatable release"
+  },
+  {
+    "plane": "Runtime",
+    "responsibility": "Execute applications, AI and workflows",
+    "contract": "Bounded execution, retries, timeouts, workload identity"
+  },
+  {
+    "plane": "Data",
+    "responsibility": "Store, process and retrieve",
+    "contract": "Access control, retention, restore, data quality"
+  },
+  {
+    "plane": "Integration",
+    "responsibility": "Connect systems and providers",
+    "contract": "Authenticated interfaces, idempotency, error handling"
+  },
+  {
+    "plane": "Security",
+    "responsibility": "Cross-cutting identity and protection",
+    "contract": "Least privilege, secret rotation, policy enforcement"
+  },
+  {
+    "plane": "Management",
+    "responsibility": "Cross-cutting reliability, governance and cost",
+    "contract": "Telemetry, SLOs, audit, cost allocation"
+  }
+]
