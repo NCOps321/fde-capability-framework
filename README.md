@@ -6,6 +6,12 @@ An independent synthesis of platform engineering, CNCF guidance, modern operatin
 
 Cloudflare First is the primary worked reference implementation, **not a requirement**. Any organisation can map its preferred tooling to the six platform planes, including Azure, AWS, GCP, hybrid or open-source stacks. The business operating model and acceptance criteria remain independent of provider choice.
 
+## [Follow the Banksia Freight story](https://ncops321.github.io/fde-capability-framework/)
+
+See how a freight team turns a pilot at the docks into a repeatable engineering practice. Select **Explore framework** on any of the nine scenes to find the relevant playbooks and implementation guides. Pin the panel to follow the links as you scroll.
+
+[Try the maturity assessment](https://ncops321.github.io/fde-capability-framework/assessment/) · [Download v2.1](https://github.com/NCOps321/fde-capability-framework/releases/tag/v2.1)
+
 ## Start here
 
 1. [Industry foundations](docs/foundations/index.md) — understand the underlying practices.
@@ -56,19 +62,17 @@ mkdocs serve
 
 Register `catalog-info.yaml` with an existing Backstage installation for TechDocs. No infrastructure is provisioned by these commands.
 
-## Publish
+## Website
 
-Create an empty private GitHub repository named `fde-capability-framework`, then run:
+Preview the story with `python -m http.server 8766 --bind 127.0.0.1 --directory website`. The assessment link opens the hosted tool. To preview the assessment separately, serve `tools/maturity-assessment` on another port.
 
-```sh
-git init -b main
-git add .
-git commit -m "Establish FDE capability framework v2"
-git remote add origin <YOUR_REPOSITORY_URL>
-git push -u origin main
-```
+GitHub Actions validates pull requests and pushes. Successful builds on `main` publish the story and assessment to GitHub Pages.
 
 See [agent instructions](AGENTS.md) and [contributing](CONTRIBUTING.md). Keep secrets and customer data out. This release validates documentation structure, not cloud services or business readiness.
+
+## Licensing
+
+Framework content is available under CC BY 4.0 and code under MIT. See [licence terms](LICENSE).
 
 ## Optional current-state assessment
 
